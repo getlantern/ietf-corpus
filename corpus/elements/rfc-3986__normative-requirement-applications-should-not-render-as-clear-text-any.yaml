@@ -1,10 +1,10 @@
 document: rfc-3986
 kind: normative-requirement
-summary: Applications SHOULD NOT render as clear text any data after the first colon ":" in a userinfo subcomponent unless that data is the empty string (indicating no password). The "user:password" format in userinfo is deprecated, and applications SHOULD reject storage of such data in unencrypted form.
+summary: Applications SHOULD NOT render as clear text any data after the first colon in a userinfo subcomponent unless that data is an empty string; applications MAY reject such data and SHOULD reject storing it unencrypted. The "user:password" format in userinfo is deprecated.
 section: 3.2.1
 rfc2119_level: SHOULD NOT
 topics:
+    - http
     - security
-    - privacy
 extracted_by: claude-sonnet-4-6
-extracted_at: "2026-11-22"
+extracted_at: "2026-11-29"

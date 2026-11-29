@@ -1,8 +1,9 @@
 document: rfc-3986
 kind: security-consideration
-summary: Back-end transcoding between character encodings (e.g., EBCDIC to UTF-8) can introduce double-encoding or incorrect decoding of percent-encoded octets if implementations fail to decode before transcoding, potentially producing incorrect resource identifiers.
+summary: Back-end transcoding between character encodings (e.g., EBCDIC to UTF-8) during URI production or consumption can produce unintended identifiers. URI producers must transcode to a US-ASCII superset before forming the URI; consumers must decode percent-encoding before reverse transcoding.
 section: "7.3"
 topics:
     - security
+    - http
 extracted_by: claude-sonnet-4-6
-extracted_at: "2026-10-11"
+extracted_at: "2026-11-29"

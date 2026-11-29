@@ -1,8 +1,8 @@
 document: rfc-7159
 kind: design-rationale
-summary: RFC 7159 changed the definition of 'JSON text' from RFC 4627 to allow any JSON value (not just object or array) as a top-level construct, enabling bare strings, numbers, and literals as valid JSON texts. This reflects widespread real-world usage.
-section: "2"
+summary: RFC 7159 changed the definition of 'JSON text' to allow any JSON value (not just objects or arrays) to fix an inconsistency with ECMAScript and ECMA-404. Implementations that generate only objects or arrays remain interoperable, as all conforming parsers will still accept them.
+section: "1.3"
 topics:
     - json
 extracted_by: claude-sonnet-4-6
-extracted_at: "2026-07-19"
+extracted_at: "2026-11-29"

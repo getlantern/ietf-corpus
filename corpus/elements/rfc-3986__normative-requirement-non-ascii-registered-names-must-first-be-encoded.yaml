@@ -1,9 +1,10 @@
 document: rfc-3986
 kind: normative-requirement
-summary: Non-ASCII registered names must first be encoded according to UTF-8 and then each octet percent-encoded. URI producing applications must not use percent-encoding in host unless it represents a UTF-8 character sequence. For internationalized domain names intended for DNS resolution, the name must be transformed to IDNA encoding prior to lookup.
+summary: Non-ASCII registered names MUST first be encoded as UTF-8 octets, then each octet percent-encoded for use as URI characters. URI producing applications MUST NOT use percent-encoding in host except to represent a UTF-8 character sequence.
 section: 3.2.2
-rfc2119_level: MUST NOT
+rfc2119_level: MUST
 topics:
+    - http
     - dns
 extracted_by: claude-sonnet-4-6
-extracted_at: "2026-08-16"
+extracted_at: "2026-11-29"
