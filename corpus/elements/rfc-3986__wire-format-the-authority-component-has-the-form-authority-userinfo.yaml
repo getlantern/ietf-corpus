@@ -1,6 +1,9 @@
 document: rfc-3986
 kind: wire-format
-summary: 'The authority component has the form: authority = [ userinfo "@" ] host [ ":" port ]. It is preceded by "//" and terminated by the next "/", "?", "#", or end of URI. Producers and normalizers should omit the ":" delimiter if the port component is empty.'
+summary: The authority component has the form `authority = [ userinfo "@" ] host [ ":" port ]`. The host is an IP-literal (IPv6/IPvFuture in square brackets), an IPv4address in dotted-decimal form, or a reg-name. Port is `*DIGIT`.
 section: "3.2"
+topics:
+    - ip
+    - dns
 extracted_by: claude-sonnet-4-6
-extracted_at: "2026-11-22"
+extracted_at: "2026-12-06"

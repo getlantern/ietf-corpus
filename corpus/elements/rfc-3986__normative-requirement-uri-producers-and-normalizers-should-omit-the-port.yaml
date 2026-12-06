@@ -1,7 +1,7 @@
 document: rfc-3986
 kind: normative-requirement
-summary: URI producers and normalizers SHOULD omit the port component and its ":" delimiter when port is empty or equals the scheme's default. A scheme MAY define a default port (e.g., HTTP defines port 80); the port type (TCP, UDP, SCTP) is defined by the URI scheme.
+summary: URI producers and normalizers SHOULD omit the port component and its ':' delimiter if the port is empty or equals the scheme's default. Implementations should accept uppercase letters as equivalent to lowercase in scheme names for robustness but SHOULD produce only lowercase scheme names.
 section: 3.2.3
 rfc2119_level: SHOULD
 extracted_by: claude-sonnet-4-6
-extracted_at: "2026-11-01"
+extracted_at: "2026-12-06"

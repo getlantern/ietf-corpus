@@ -1,8 +1,6 @@
 document: rfc-3986
 kind: wire-format
-summary: 'The path is defined by five mutually exclusive ABNF rules (path-abempty, path-absolute, path-noscheme, path-rootless, path-empty) that enforce structural constraints: with authority, path must be empty or start with "/"; without authority, path cannot start with "//"; a relative-path reference''s first segment cannot contain ":".'
+summary: The path is defined by five mutually exclusive ABNF rules (path-abempty, path-absolute, path-noscheme, path-rootless, path-empty) to disambiguate whether authority is present, whether the path is relative, and whether a colon could be mistaken for a scheme delimiter.
 section: "3.3"
-topics:
-    - http
 extracted_by: claude-sonnet-4-6
-extracted_at: "2026-10-18"
+extracted_at: "2026-12-06"

@@ -1,8 +1,6 @@
 document: rfc-3986
 kind: design-rationale
-summary: The generic URI syntax is a superset of all URI scheme syntaxes, enabling scheme-independent parsing of URI references. This decouples the evolution of identification schemes from the evolution of protocols and data formats that use URIs.
+summary: The generic URI syntax is a superset of all valid URI schemes, allowing a scheme-independent parser to extract major components (scheme, authority, path, query, fragment) without knowing scheme-specific rules. This decouples identification scheme evolution from protocol and implementation evolution.
 section: 1.1.1
-topics:
-    - http
 extracted_by: claude-sonnet-4-6
-extracted_at: "2026-11-29"
+extracted_at: "2026-12-06"

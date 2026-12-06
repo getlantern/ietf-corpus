@@ -1,8 +1,8 @@
 document: rfc-7159
 kind: wire-format
-summary: A JSON string begins and ends with quotation marks (%x22). All Unicode characters may appear unescaped except quotation mark, reverse solidus, and control characters U+0000–U+001F. BMP characters may be escaped as \uXXXX (six characters); non-BMP characters are encoded as a 12-character UTF-16 surrogate pair (e.g., \uD834\uDD1E for U+1D11E).
+summary: 'A JSON string begins and ends with quotation marks (%x22). All Unicode characters may be used except those that must be escaped: quotation mark, reverse solidus, and control characters U+0000 through U+001F. Escape sequences use a reverse solidus followed by a single character or \uXXXX for BMP code points, or a 12-character surrogate pair sequence for characters outside the BMP.'
 section: "7"
 topics:
     - json
 extracted_by: claude-sonnet-4-6
-extracted_at: "2026-10-25"
+extracted_at: "2026-12-06"

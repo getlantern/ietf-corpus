@@ -1,8 +1,6 @@
 document: rfc-3986
 kind: design-rationale
-summary: The fragment identifier is separated from the URI before any server interaction and processed solely by the user agent. This client-side handling prevents information providers from denying reference authors the right to selectively refer to parts of a resource, and makes it easier to add new media types than new URI schemes.
+summary: The fragment identifier is separated from the URI before dereferencing and is processed solely by the user agent, not the scheme-specific process. This prevents resource providers from denying reference authors the right to point to specific portions of a resource, and makes fragment identification orthogonal to scheme design.
 section: "3.5"
-topics:
-    - http
 extracted_by: claude-sonnet-4-6
-extracted_at: "2026-10-18"
+extracted_at: "2026-12-06"
